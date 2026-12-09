@@ -20,10 +20,14 @@ Each automated Release includes:
 
 ## Compatibility
 
-- Intel Mac (`x86_64`)
-- macOS 13 (Ventura) or later for the v0.23.6 Intel build. macOS 12 (Monterey) is not supported by this build.
+- Intel Mac (`x86_64`).
+- **Intel v1.0.0 requires macOS 13 (Ventura) or later.** macOS 12 (Monterey) is not supported by this build.
 
-The [upstream v0.23.6 build configuration](https://github.com/NousResearch/hermes-agent/blob/v0.23.6/apps/desktop/electron-builder.config.cjs#L172) sets macOS 13.0 as the minimum. Automated builds and validation run on GitHub's macOS 15 Intel runner; that does not constitute testing on Ventura.
+The minimum macOS version can vary by release. Check the upstream build
+configuration for the matching release tag. For example, the
+[v1.0.0 build configuration](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/apps/desktop/electron-builder.config.cjs#L174-L175)
+sets the minimum to macOS 13.0. Automated builds and validation run on GitHub's
+macOS 15 Intel runner; this does not verify that the app launches on Ventura.
 
 ## Gatekeeper Notice
 
